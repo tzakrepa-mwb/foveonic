@@ -1,0 +1,8 @@
+blue-parking-sign 3136x4704 edges {'0-35% outward': 329, '0-35% inward': 192, '35-60% outward': 784, '35-60% inward': 433, '60-85% outward': 1911, '60-85% inward': 1555}
+  default      3.8%   4.3%   4.1%   5.7%   2.8%   3.4%
+  align        3.3%   4.6%   4.6%   6.4%   4.9%   5.5%
+  defringe     3.2%   4.6%   3.8%   5.7%   2.4%   3.9%
+blue-parking-sign 3136x4704 edges {'0-35% outward': 329, '0-35% inward': 192, '35-60% outward': 784, '35-60% inward': 433, '60-85% outward': 1911, '60-85% inward': 1555}
+  default   R move -0.014+-0.061 rest +0.484  B move -0.017+-0.036 rest -0.267 | R move +0.079+-0.046 rest +0.117  B move -0.046+-0.027 rest -0.233 | R move +0.050+-0.022 rest +0.123  B move +0.002+-0.018 rest -0.193
+  align     R move -0.051+-0.060 rest +0.480  B move -0.037+-0.035 rest -0.276 | R move +0.012+-0.046 rest +0.115  B move -0.072+-0.027 rest -0.233 | R move -0.122+-0.023 rest +0.132  B move -0.096+-0.017 rest -0.165
+  defringe  R move -0.046+-0.060 rest +0.485  B move -0.040+-0.035 rest -0.271 | R move +0.062+-0.046 rest +0.120  B move -0.035+-0.026 rest -0.224 | R move -0.050+-0.022 rest +0.128  B move +0.002+-0.017 rest -0.174

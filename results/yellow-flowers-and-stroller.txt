@@ -1,0 +1,8 @@
+yellow-flowers-and-stroller 4704x3136 edges {'0-35% outward': 1636, '0-35% inward': 2046, '35-60% outward': 4254, '35-60% inward': 4032, '60-85% outward': 6000, '60-85% inward': 6000}
+  default      2.8%   1.5%   1.6%   3.4%   2.8%   4.8%
+  align        2.8%   1.4%   1.7%   3.4%   2.7%   4.6%
+  defringe     3.6%   2.3%   1.7%   3.5%   2.6%   3.0%
+yellow-flowers-and-stroller 4704x3136 edges {'0-35% outward': 1636, '0-35% inward': 2046, '35-60% outward': 4254, '35-60% inward': 4032, '60-85% outward': 6000, '60-85% inward': 6000}
+  default   R move -0.036+-0.009 rest +0.018  B move -0.040+-0.013 rest +0.027 | R move -0.016+-0.007 rest +0.031  B move -0.092+-0.009 rest +0.056 | R move +0.048+-0.006 rest +0.035  B move -0.232+-0.009 rest +0.062
+  align     R move -0.054+-0.009 rest +0.021  B move -0.021+-0.013 rest +0.023 | R move -0.050+-0.007 rest +0.030  B move -0.065+-0.009 rest +0.056 | R move -0.036+-0.006 rest +0.042  B move -0.138+-0.009 rest +0.057
+  defringe  R move -0.068+-0.009 rest +0.020  B move -0.071+-0.012 rest +0.023 | R move -0.063+-0.006 rest +0.032  B move -0.056+-0.009 rest +0.055 | R move -0.021+-0.006 rest +0.040  B move -0.017+-0.009 rest +0.052

@@ -1,0 +1,16 @@
+9 photos
+blue-parking-sign            0.02 -> 0.05 -> 0.05 | 0.12 -> 0.08 -> 0.10 | 0.05 -> 0.12 -> 0.05  || mean peak 4.0% -> 4.9% -> 3.9%
+glossy-leaves-and-buds       0.09 -> 0.07 -> 0.06 | 0.13 -> 0.10 -> 0.07 | 0.17 -> 0.06 -> 0.05  || mean peak 3.1% -> 2.9% -> 2.9%
+merrill-hazy-coast           0.08 -> 0.04 -> 0.01 | 0.12 -> 0.08 -> 0.06 | 0.27 -> 0.04 -> 0.04  || mean peak 1.9% -> 2.4% -> 2.1%
+paper-and-recycling-can      0.13 -> 0.05 -> 0.05 | 0.03 -> 0.05 -> 0.05 | 0.10 -> 0.06 -> 0.06  || mean peak 3.6% -> 3.3% -> 3.3%
+rocks-and-tree-shadows       0.06 -> 0.04 -> 0.04 | 0.18 -> 0.02 -> 0.01 | 0.41 -> 0.03 -> 0.03  || mean peak 4.4% -> 4.2% -> 3.7%
+sunlit-metal-latch           0.22 -> 0.08 -> 0.04 | 0.27 -> 0.12 -> 0.01 | 0.32 -> 0.17 -> 0.06  || mean peak 3.3% -> 3.1% -> 2.2%
+sunlit-red-flower            0.05 -> 0.02 -> 0.06 | 0.05 -> 0.11 -> 0.02 | 0.07 -> 0.09 -> 0.07  || mean peak 6.6% -> 6.9% -> 6.7%
+turquoise-still-life         0.07 -> 0.02 -> 0.04 | 0.14 -> 0.03 -> 0.04 | 0.26 -> 0.06 -> 0.01  || mean peak 0.8% -> 1.2% -> 0.8%
+yellow-flowers-and-stroller  0.04 -> 0.05 -> 0.07 | 0.09 -> 0.07 -> 0.06 | 0.28 -> 0.14 -> 0.02  || mean peak 2.8% -> 2.8% -> 2.8%
+median spread 0.068 -> 0.051 -> 0.046 | 0.125 -> 0.076 -> 0.049 | 0.255 -> 0.060 -> 0.052
+median of mean peak 3.33 -> 3.08 -> 2.93
+align zones with a larger spread than off: [('blue-parking-sign', 0, 0.017, 0.051), ('blue-parking-sign', 2, 0.05, 0.122), ('paper-and-recycling-can', 1, 0.026, 0.049), ('sunlit-red-flower', 1, 0.046, 0.108), ('sunlit-red-flower', 2, 0.066, 0.088), ('yellow-flowers-and-stroller', 0, 0.04, 0.054)]
+align photos with a larger mean peak: ['blue-parking-sign', 'merrill-hazy-coast', 'sunlit-red-flower', 'turquoise-still-life']
+defringe zones with a larger spread than off: [('blue-parking-sign', 0, 0.017, 0.046), ('blue-parking-sign', 2, 0.05, 0.052), ('paper-and-recycling-can', 1, 0.026, 0.049), ('sunlit-red-flower', 0, 0.048, 0.056), ('sunlit-red-flower', 2, 0.066, 0.067), ('yellow-flowers-and-stroller', 0, 0.04, 0.071)]
+defringe photos with a larger mean peak: ['merrill-hazy-coast', 'sunlit-red-flower']
